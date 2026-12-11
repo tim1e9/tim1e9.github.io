@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 104 60" shape-rendering="crispEdges">
+  <defs>
+    <path id="wave" d="M0 0h4v1h5v-1h4v1H9v1H4V1H0z"/>
+  </defs>
+  <g fill="#ffc576">
+    <path d="M63 5h12v2h4v3h3v4h2v9H54v-9h2v-4h3V7h4z"/>
+    <path fill="#ed8751" d="M54 17h30v2H54zM54 21h30v2H54z"/>
+  </g>
+  <path fill="#9fdcd3" d="M12 14h5v-3h4V9h7v3h4v2h5v2H12zM80 11h5V9h5v2h3v1H80z"/>
+  <path fill="#398885" d="M9 24h87v2H9zM3 28h98v4H3zM8 34h87v4H8zM14 40h76v3H14zM20 45h64v2H20zM28 49h49v2H28z"/>
+  <path fill="#ffcf90" d="M58 24h22v2H58zM62 28h14v2H62zM65 32h9v1h-9z"/>
+  <g fill="#9ae5d8">
+    <use href="#wave" x="10" y="25"/><use href="#wave" x="34" y="30"/><use href="#wave" x="51" y="36"/><use href="#wave" x="31" y="43"/><use href="#wave" x="81" y="33"/><use href="#wave" x="54" y="49"/>
+  </g>
+  <!-- Shark fin and a swimmer heading right -->
+  <path fill="#102d39" d="M19 36h3v-4h2v-7h-2v-5h4v2h4v3h3v3h2v4h2v4h4v2H19z"/>
+  <path fill="#7498a6" d="M25 22h1v2h3v3h2v3h2v4h2v2h-4v-5h-2v-4h-2v-2h-2z"/>
+  <path fill="#ffd09c" d="M63 39v-4h3v-4h5v3h-3v4h6v-3h8v5h-2v2h-9v-2h-8z"/>
+  <path fill="#ff7744" d="M73 36v-4h2v-2h6v2h2v4z"/>
+  <path fill="#102d39" d="M78 36h5v2h-5z"/>
+  <path fill="#d6f4e8" d="M12 37h9v-2h3v3h13v-2h2v2h6v2H12zM53 41h5v-3h2v2h5v2h7v-1h6v2h6v2H53zM55 35h2v2h-2zM48 39h2v2h-2z"/>
+</svg>

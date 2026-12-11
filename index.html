@@ -1,6 +1,82 @@
-<html>
-<head><title>Hello</title></head>
+<!doctype html>
+<html lang="en" id="top">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tim Crowley — Writing, games &amp; engineering</title>
+  <meta name="description" content="Writing, games, experiments, and engineering tools by Tim Crowley, a retired software engineer.">
+  <link rel="stylesheet" href="styles.css">
+</head>
 <body>
-Hello World
+  <nav aria-label="On this page">
+    <a href="#writing">Writing</a>
+    <a href="#games">Games</a>
+    <a href="#tools">Engineering</a>
+    <a href="https://github.com/tim1e9">GitHub ↗</a>
+  </nav>
+  <main>
+    <header>
+      <h1>Tim Crowley</h1>
+      <img src="workbench.svg" alt="" width="264" height="204">
+      <p>I’m a retired software engineer. I still like building things and figuring out how they work. That’s led to projects about music discovery, a few arcade games, and one attempt to teach a computer what a hot dog looks like.</p>
+    </header>
+
+    <section id="writing">
+      <h2>Writing &amp; Interests</h2>
+      <ul>
+        <li>
+          <svg aria-hidden="true"><use href="icons.svg#dreams"/></svg>
+          <a href="https://github.com/tim1e9/artificial_dreams">Artificial Dreams</a>
+          <p>Thought experiments about AI, creativity, and what it means to be human. A little Asimov, a lot of open questions.</p>
+        </li>
+        <li>
+          <svg aria-hidden="true"><use href="icons.svg#record"/></svg>
+          <a href="https://github.com/tim1e9/slopify">Slopify</a>
+          <p>I kept discovering songs and wondering who made them. So I built a Spotify client that tells me more about the artists as I listen.</p>
+        </li>
+      </ul>
+    </section>
+
+    <section id="games">
+      <h2>Games &amp; Experiments</h2>
+      <ul>
+        <li class="featured">
+          <a href="https://github.com/tim1e9/one_shots">One Shots</a>
+          <p>What happens when you give AI a game idea and a single shot at building it?</p>
+          <p>In <em>Swim Home</em>, you dodge sharks and pick up trash off the Florida coast.</p>
+        </li>
+        <li>
+          <svg aria-hidden="true"><use href="icons.svg#ghost"/></svg>
+          <a href="https://github.com/tim1e9/halloween_invaders">Halloween Invaders</a>
+          <p>A classic arcade premise with a Halloween cast. Ghosts, witches, and Dracula advance to sound effects synthesized right in the browser.</p>
+        </li>
+        <li>
+          <svg aria-hidden="true"><use href="icons.svg#hotdog"/></svg>
+          <a href="https://github.com/tim1e9/hotdog_not_hotdog">Hot Dog / Not Hot Dog</a>
+          <p>A walkthrough of training an image detector, from labeling photos to drawing little red boxes around hot dogs.</p>
+        </li>
+      </ul>
+    </section>
+
+    <section id="tools">
+      <h2>Tools &amp; Infrastructure</h2>
+      <ul>
+        <li>
+          <svg aria-hidden="true"><use href="icons.svg#terminal"/></svg>
+          <a href="https://github.com/tim1e9/localmotive">Localmotive</a>
+          <p>Run and test AWS Lambda functions locally. Send HTTP requests to Python, JavaScript, or TypeScript functions without deploying to AWS.</p>
+        </li>
+        <li>
+          <svg aria-hidden="true"><use href="icons.svg#servers"/></svg>
+          <a href="https://github.com/tim1e9/kubernetes-the-hard-way-on-ibm-vpc">Kubernetes the Hard Way on IBM VPC</a>
+          <p>Build a Kubernetes cluster by hand in 14 labs, from TLS certificates to DNS. My adaptation of Kelsey Hightower’s guide for IBM Cloud VPC.</p>
+        </li>
+      </ul>
+    </section>
+  </main>
+  <footer>
+    <a href="https://github.com/tim1e9">@tim1e9 on GitHub ↗</a>
+    <a href="#top">Back to top ↑</a>
+  </footer>
 </body>
 </html>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 88 68" shape-rendering="crispEdges">
+  <defs>
+    <pattern id="dots" width="4" height="4" patternUnits="userSpaceOnUse"><path fill="#dedacf" d="M0 0h.6v.6H0z"/></pattern>
+  </defs>
+  <path fill="url(#dots)" d="M0 2h88v60H0z"/>
+  <path fill="#dbd7c4" d="M2 57h82v2H72v2H14v-2H2zM24 63h44v2H24z"/>
+  <g fill="#213b38">
+    <!-- Compact computer and recessed screen -->
+    <path d="M27 8h34v2h2v42h-2v5H27v-5h-2V10h2z"/>
+    <path fill="#b8ac91" d="M27 10h34v40H27zM29 52h30v3H29z"/>
+    <path fill="#eee2c2" d="M27 10h31v38H27z"/>
+    <path fill="#fff6db" d="M27 10h31v2H29v36h-2z"/>
+    <path d="M33 14h20v2h2v18h-2v2H33v-2h-2V16h2z"/>
+    <path fill="#31615c" d="M33 17h20v16H33z"/>
+    <path fill="#9bebbf" d="M38 21h2v4h-2zM46 21h2v4h-2zM38 27h2v2h-2zM40 29h6v2h-6zM46 27h2v2h-2z"/>
+    <path d="M44 41h11v2H44z"/><path fill="#d56132" d="M31 40h4v4h-4z"/>
+    <!-- Keyboard -->
+    <path d="M25 55h38v3h2v3h2v3H21v-3h2v-3h2z"/>
+    <path fill="#efe3c5" d="M27 57h34v2h2v3H25v-3h2z"/>
+    <path stroke="#998f79" stroke-dasharray="3 1" d="M28 58.5h32M26 60.5h36"/>
+    <!-- Potted plant -->
+    <path d="M13 44V33h-3v-2H7v-4H5v-6h5v2h3v4h2v5h2v-4h3v-2h4v6h-2v3h-3v2h-4v7zM12 41H7v-2H4v-3H2v-5h5v2h3v3h2z"/>
+    <path fill="#689b66" d="M7 23h2v2h2v4H9v-2H7zM17 33h2v-3h3v2h-2v2h-3zM4 33h2v2h2v3H6v-2H4z"/>
+    <path d="M5 42h18v6h-2v7h-2v2H9v-2H7v-7H5z"/>
+    <path fill="#d76a3e" d="M7 44h14v2H7zM9 48h10v7H9z"/><path fill="#ffab65" d="M9 48h3v7H9z"/>
+    <!-- Coffee and steam -->
+    <path d="M67 44h13v2h5v8h-5v3H69v-2h-2z"/>
+    <path fill="#faf8f0" d="M80 48h3v4h-3z"/><path fill="#e89245" d="M69 46h9v9h-9z"/>
+    <path fill="#b2ab95" d="M70 41v-4h2v-3h-2v-4h2v4h2v3h-2v4zM76 41v-3h2v-4h2v4h-2v3z"/>
+  </g>
+  <path fill="#d17337" d="M15 10h2v3h3v2h-3v3h-2v-3h-3v-2h3zM71 15h2v4h4v2h-4v4h-2v-4h-4v-2h4zM80 9h2v2h-2z"/>
+</svg>
