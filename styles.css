@@ -121,7 +121,16 @@ a:hover, a:focus-visible {
   padding: 1.9rem 39% 1.9rem 2rem;
 }
 
-.featured a { color: #ffd28a; font-size: 1.6rem; }
+.featured a { color: #ffd28a; }
+.featured > a { font-size: 1.6rem; }
+.game-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem 1.4rem;
+  margin-top: 1rem;
+}
+.game-links a { font-size: 1rem; }
+.game-links a:last-child { color: #c3e2da; font-weight: 500; }
 .featured a:hover, .featured a:focus-visible { color: white; }
 .featured p + p { color: #c3e2da; margin-top: .65rem; }
 

@@ -1,0 +1,65 @@
+.marquee {
+  display: block;
+  text-align: center;
+}
+
+.marquee p {
+  max-width: 38rem;
+  margin: 1rem auto 0;
+}
+
+h2 + p {
+  max-width: 66ch;
+  margin: 1rem 0 1.5rem;
+  color: #41514e;
+}
+
+.lineup {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.25rem;
+}
+
+article {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  background: #153e40;
+  color: #faf8f0;
+  border-radius: .65rem;
+  padding: 1.25rem;
+}
+
+article img {
+  width: 100%;
+  max-width: 16rem;
+  height: auto;
+  align-self: center;
+}
+
+h3 {
+  font: bold 1.8rem/1.2 Georgia, serif;
+  margin: 1rem 0 .5rem;
+}
+
+article p {
+  flex: 1;
+  margin-bottom: 1.25rem;
+  text-wrap: pretty;
+}
+
+article a {
+  color: #ffd28a;
+  font-weight: 650;
+  padding: .3rem 0;
+  text-decoration: underline 1px;
+  text-underline-offset: .2em;
+}
+
+article a + a { color: #c3e2da; font-weight: 400; }
+article a:hover, article a:focus-visible { color: white; }
+
+@media (max-width: 49rem) {
+  .lineup { grid-template-columns: 1fr; }
+  article { max-width: 26rem; margin: auto; }
+}
