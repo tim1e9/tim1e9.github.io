@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no" />
+    <title>Picnic — Beach Arcade</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        background: #172541;
+        overflow: hidden;
+      }
+      canvas {
+        display: block;
+        width: 100vw;
+        height: 100dvh;
+        image-rendering: pixelated;
+        touch-action: none;
+        user-select: none;
+      }
+    </style>
+  </head>
+  <body>
+    <canvas
+      aria-label="Picnic beach arcade game. Choose difficulty with left and right. Enter to start. Move with arrows, press Space to shoo. P pauses, M toggles sound."
+    ></canvas>
+    <script src="art.js"></script>
+    <script src="game.js"></script>
+  </body>
+</html>
