@@ -113,7 +113,7 @@ a:hover, a:focus-visible {
 }
 
 .featured {
-  background: #153e40 url(swim.svg) no-repeat right center / 36% auto;
+  background: #153e40 url(one-shots/workshop.svg) no-repeat right center / 36% auto;
   border-radius: .65rem;
   color: #f9f6e9;
   box-sizing: border-box;

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 92" shape-rendering="crispEdges">
+  <defs>
+    <pattern id="grid" width="6" height="6" patternUnits="userSpaceOnUse"><path fill="#39716b" d="M0 0h1v1H0z"/></pattern>
+    <pattern id="layers" width="2" height="3" patternUnits="userSpaceOnUse"><path fill="#ffab54" d="M0 0h2v1H0z"/></pattern>
+  </defs>
+  <path fill="url(#grid)" d="M4 10h150v69H4z"/>
+  <path fill="#102f39" d="M3 76h151v6h-18v3H26v-3H3z"/>
+  <!-- Arcade cabinet -->
+  <path fill="#102436" d="M17 7h45v4h5v60h-4v8H13V48h4v-5h4V26h-4z"/>
+  <path fill="#b34b42" d="M50 10h11v4h3v54h-4v8h-8V49h5V24h-7z"/>
+  <path fill="#ff8650" d="M19 10h37v13H19zM23 24h31v20H23zM15 49h39v6H15zM16 58h36v18H16z"/>
+  <path fill="#ffcf76" d="M21 12h33v8H21zM23 45h28v2h3v3H17v-2h4v-2h2zM17 58h34v2H17z"/>
+  <path fill="#213c4f" d="M25 24h27v20H25zM19 61h30v14H19z"/>
+  <path fill="#0b262f" d="M27 26h23v16H27zM29 46h8v2h-8zM32 42h2v5h-2zM30 63h9v9h-9z"/>
+  <path fill="#d3533d" d="M25 14h3v4h-3zM31 14h13v4H31zM47 14h3v4h-3zM30 40h6v4h-6zM41 46h4v2h-4zM47 46h4v2h-4zM33 65h3v4h-3z"/>
+  <path fill="#81e6bd" d="M34 28h2v2h-2zM42 28h2v2h-2zM36 30h6v2h3v2h2v4h-2v-2H33v2h-2v-4h2v-2h3zM35 37h3v2h-3zM41 37h3v2h-3z"/>
+  <path fill="#102436" d="M35 33h2v2h-2zM41 33h2v2h-2z"/>
+  <!-- Filament spool and printer -->
+  <path fill="#0d2631" d="M75 71h4V23h7v-5h41v5h11v48h4v8H75z"/>
+  <path fill="#24585b" d="M84 27h49v42H84z"/>
+  <path fill="#82b0af" d="M79 21h59v5H79zM80 26h4v43h-4zM133 26h4v43h-4zM83 38h51v3H83zM78 70h61v2H78z"/>
+  <path fill="#417782" d="M85 27h3v40h-3zM129 27h3v40h-3zM89 31h39v2H89zM77 73h63v4H77z"/>
+  <path fill="#fb8240" d="M98 7h18v11H98zM115 10h7v2h3v8h-2v-7h-8zM107 26h2v10h-2z"/>
+  <path fill="url(#layers)" d="M98 7h18v11H98z"/>
+  <path fill="#94c7c3" d="M95 5h4v15h-4zM115 5h4v15h-4zM86 66h45v3H86z"/>
+  <path fill="#122d3e" d="M101 34h14v10h-4v3h-6v-3h-4zM117 73h13v4h-13z"/>
+  <path fill="#c5e2d5" d="M103 35h10v8h-10zM119 74h8v2h-8z"/>
+  <path fill="#417782" d="M106 36h4v6h-4zM105 37h6v4h-6z"/>
+  <path fill="#ffcc68" d="M107 46h2v4h-2zM134 74h2v2h-2z"/>
+  <!-- Bucket on the print bed -->
+  <path fill="#ef6631" d="M94 50h28v4h-2v6h-2v5H98v-5h-2v-6h-2z"/>
+  <path fill="url(#layers)" d="M98 54h16v11H98z"/>
+  <path fill="#ffd078" d="M94 50h28v2H94zM98 55h2v5h-2zM100 60h2v4h-2zM71 9h2v4h4v2h-4v4h-2v-4h-4v-2h4zM145 37h2v3h3v2h-3v3h-2v-3h-3v-2h3zM8 30h2v3h3v2h-3v3H8v-3H5v-2h3z"/>
+</svg>

@@ -1,0 +1,32 @@
+.photos {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.25rem;
+  margin-top: 1.5rem;
+}
+
+figure { margin: 0; }
+figure a, figure img { display: block; }
+figure img { width: 100%; height: auto; border-radius: .65rem; }
+figcaption { margin-top: .5rem; color: #49534f; font-size: .9rem; }
+
+section { max-width: 42rem; margin: auto; }
+section p { margin: 1rem 0 0; font-size: 1.075rem; }
+
+dl {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: .75rem 1.25rem;
+  margin: 1.25rem 0 0;
+  padding: 1.25rem;
+  border-radius: .65rem;
+  background: #f1e9d9;
+}
+
+dt { font-weight: 600; }
+dd { margin: 0; }
+.sources { display: flex; flex-wrap: wrap; gap: .75rem 1.5rem; margin-top: 1rem; }
+
+@media (max-width: 40rem) {
+  .photos { grid-template-columns: 1fr; }
+}
