@@ -56,7 +56,25 @@ article a {
   text-underline-offset: .2em;
 }
 
-article a + a { color: #c3e2da; font-weight: 400; }
+.play, .upcoming {
+  padding: .65rem 0;
+  margin-bottom: .75rem;
+}
+
+.upcoming, article a:last-child { color: #c3e2da; font-weight: 400; }
+
+article .play {
+  background: #ffd28a;
+  color: #153e40;
+  border-radius: .4rem;
+  padding-inline: 1rem;
+  text-decoration: none;
+}
+
+article .play:hover, article .play:focus-visible {
+  background: white;
+  color: #153e40;
+}
 article a:hover, article a:focus-visible { color: white; }
 
 @media (max-width: 49rem) {
